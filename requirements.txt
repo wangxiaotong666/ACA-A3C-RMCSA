@@ -1,0 +1,6 @@
+# Required packages for Plot_Pareto_Frontier.py
+numpy>=1.24
+matplotlib>=3.7
+# Optional (if you use conda, install from conda-forge):
+# conda install -c conda-forge numpy matplotlib
+
